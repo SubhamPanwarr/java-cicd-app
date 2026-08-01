@@ -1,0 +1,7 @@
+.git
+.gitignore
+README.md
+Jenkinsfile
+target/*.original
+target/surefire-reports
+target/site
